@@ -84,7 +84,7 @@ text{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}
 <line x1="40" y1="750" x2="960" y2="750" stroke="#21262d"/>
 <text class="h" x="48" y="782">GITHUB ACTIVITY</text>
 <rect class="tile" x="48" y="800" width="210" height="64" rx="10"/>
-<text class="big" x="64" y="834">41</text>
+<text class="big" x="64" y="834">42</text>
 <text class="label" x="64" y="852">REPOSITORIES</text>
 <rect class="tile" x="274" y="800" width="210" height="64" rx="10"/>
 <text class="big" x="290" y="834">10</text>
@@ -93,19 +93,21 @@ text{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}
 <text class="big" x="64" y="910">2</text>
 <text class="label" x="64" y="928">FOLLOWERS</text>
 <rect class="tile" x="274" y="876" width="210" height="64" rx="10"/>
-<text class="big" x="290" y="910">153</text>
+<text class="big" x="290" y="910">164</text>
 <text class="label" x="290" y="928">CONTRIBUTIONS</text>
 <text class="label" x="48" y="974">MOST USED LANGUAGES (BY REPOSITORY)</text>
-<rect x="48.0" y="986" width="256.5" height="10" rx="3" fill="#58a6ff"/>
-<rect x="304.5" y="986" width="102.6" height="10" rx="3" fill="#bc8cff"/>
-<rect x="407.1" y="986" width="25.6" height="10" rx="3" fill="#3fb950"/>
-<rect x="432.7" y="986" width="25.6" height="10" rx="3" fill="#f0883e"/>
-<rect x="458.4" y="986" width="25.6" height="10" rx="3" fill="#ff7b72"/>
-<circle cx="53" cy="1018" r="5" fill="#58a6ff"/><text x="64" y="1022" font-size="12" fill="#c9d1d9">Python 59%</text>
-<circle cx="155" cy="1018" r="5" fill="#bc8cff"/><text x="166" y="1022" font-size="12" fill="#c9d1d9">Jupyter Notebook 24%</text>
+<rect x="48.0" y="986" width="242.2" height="10" rx="3" fill="#58a6ff"/>
+<rect x="290.2" y="986" width="96.9" height="10" rx="3" fill="#bc8cff"/>
+<rect x="387.1" y="986" width="24.2" height="10" rx="3" fill="#3fb950"/>
+<rect x="411.3" y="986" width="24.2" height="10" rx="3" fill="#f0883e"/>
+<rect x="435.6" y="986" width="24.2" height="10" rx="3" fill="#ff7b72"/>
+<rect x="459.8" y="986" width="24.2" height="10" rx="3" fill="#d2a8ff"/>
+<circle cx="53" cy="1018" r="5" fill="#58a6ff"/><text x="64" y="1022" font-size="12" fill="#c9d1d9">Python 56%</text>
+<circle cx="155" cy="1018" r="5" fill="#bc8cff"/><text x="166" y="1022" font-size="12" fill="#c9d1d9">Jupyter Notebook 22%</text>
 <circle cx="327" cy="1018" r="5" fill="#3fb950"/><text x="338" y="1022" font-size="12" fill="#c9d1d9">TypeScript 6%</text>
-<circle cx="53" cy="1038" r="5" fill="#f0883e"/><text x="64" y="1042" font-size="12" fill="#c9d1d9">C# 6%</text>
-<circle cx="127" cy="1038" r="5" fill="#ff7b72"/><text x="138" y="1042" font-size="12" fill="#c9d1d9">HTML 6%</text>
+<circle cx="53" cy="1038" r="5" fill="#f0883e"/><text x="64" y="1042" font-size="12" fill="#c9d1d9">JavaScript 6%</text>
+<circle cx="183" cy="1038" r="5" fill="#ff7b72"/><text x="194" y="1042" font-size="12" fill="#c9d1d9">C# 6%</text>
+<circle cx="257" cy="1038" r="5" fill="#d2a8ff"/><text x="268" y="1042" font-size="12" fill="#c9d1d9">HTML 6%</text>
 <text class="label" x="520" y="788">CONTRIBUTION GRAPH</text>
 <rect class="tile" x="520" y="806" width="440" height="190" rx="10"/>
 <rect class="grow" style="animation-delay:0.00s" x="536.0" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
@@ -160,8 +162,8 @@ text{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}
 <rect class="grow" style="animation-delay:0.98s" x="913.2" y="943.6" width="5.7" height="22.4" rx="1.5" fill="url(#bar)"/>
 <rect class="grow" style="animation-delay:1.00s" x="920.9" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
 <rect class="grow" style="animation-delay:1.02s" x="928.6" y="948.1" width="5.7" height="17.9" rx="1.5" fill="url(#bar)"/>
-<rect class="grow" style="animation-delay:1.04s" x="936.3" y="916.7" width="5.7" height="49.3" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.04s" x="936.3" y="867.4" width="5.7" height="98.6" rx="1.5" fill="url(#bar)"/>
 <text class="mono" x="536" y="986" font-size="11" fill="#7d8590">contributions in the last year</text>
 <text class="mono" x="944" y="986" font-size="11" fill="#7d8590" text-anchor="end">peak 29</text>
-<text class="mono" x="952" y="1070" font-size="12" fill="#484f58" text-anchor="end">github.com/Hashir2022  |  updated 2026-12-11</text>
+<text class="mono" x="952" y="1070" font-size="12" fill="#484f58" text-anchor="end">github.com/Hashir2022  |  updated 2026-12-12</text>
 </svg>
