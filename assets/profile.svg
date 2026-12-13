@@ -93,7 +93,7 @@ text{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}
 <text class="big" x="64" y="910">2</text>
 <text class="label" x="64" y="928">FOLLOWERS</text>
 <rect class="tile" x="274" y="876" width="210" height="64" rx="10"/>
-<text class="big" x="290" y="910">164</text>
+<text class="big" x="290" y="910">165</text>
 <text class="label" x="290" y="928">CONTRIBUTIONS</text>
 <text class="label" x="48" y="974">MOST USED LANGUAGES (BY REPOSITORY)</text>
 <rect x="48.0" y="986" width="242.2" height="10" rx="3" fill="#58a6ff"/>
@@ -125,13 +125,13 @@ text{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}
 <rect class="grow" style="animation-delay:0.24s" x="628.4" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
 <rect class="grow" style="animation-delay:0.26s" x="636.1" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
 <rect class="grow" style="animation-delay:0.28s" x="643.8" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
-<rect class="grow" style="animation-delay:0.30s" x="651.5" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
-<rect class="grow" style="animation-delay:0.32s" x="659.2" y="939.1" width="5.7" height="26.9" rx="1.5" fill="url(#bar)"/>
-<rect class="grow" style="animation-delay:0.34s" x="666.9" y="921.2" width="5.7" height="44.8" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.30s" x="651.5" y="939.1" width="5.7" height="26.9" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.32s" x="659.2" y="921.2" width="5.7" height="44.8" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.34s" x="666.9" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
 <rect class="grow" style="animation-delay:0.36s" x="674.6" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
-<rect class="grow" style="animation-delay:0.38s" x="682.3" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
-<rect class="grow" style="animation-delay:0.40s" x="690.0" y="894.3" width="5.7" height="71.7" rx="1.5" fill="url(#bar)"/>
-<rect class="grow" style="animation-delay:0.42s" x="697.7" y="925.7" width="5.7" height="40.3" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.38s" x="682.3" y="894.3" width="5.7" height="71.7" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.40s" x="690.0" y="925.7" width="5.7" height="40.3" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.42s" x="697.7" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
 <rect class="grow" style="animation-delay:0.44s" x="705.4" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
 <rect class="grow" style="animation-delay:0.46s" x="713.1" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
 <rect class="grow" style="animation-delay:0.48s" x="720.8" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
@@ -140,30 +140,30 @@ text{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}
 <rect class="grow" style="animation-delay:0.54s" x="743.8" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
 <rect class="grow" style="animation-delay:0.56s" x="751.5" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
 <rect class="grow" style="animation-delay:0.58s" x="759.2" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
-<rect class="grow" style="animation-delay:0.60s" x="766.9" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
-<rect class="grow" style="animation-delay:0.62s" x="774.6" y="934.6" width="5.7" height="31.4" rx="1.5" fill="url(#bar)"/>
-<rect class="grow" style="animation-delay:0.64s" x="782.3" y="957.0" width="5.7" height="9.0" rx="1.5" fill="url(#bar)"/>
-<rect class="grow" style="animation-delay:0.66s" x="790.0" y="952.6" width="5.7" height="13.4" rx="1.5" fill="url(#bar)"/>
-<rect class="grow" style="animation-delay:0.68s" x="797.7" y="836.0" width="5.7" height="130.0" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.60s" x="766.9" y="934.6" width="5.7" height="31.4" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.62s" x="774.6" y="957.0" width="5.7" height="9.0" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.64s" x="782.3" y="952.6" width="5.7" height="13.4" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.66s" x="790.0" y="836.0" width="5.7" height="130.0" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.68s" x="797.7" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
 <rect class="grow" style="animation-delay:0.70s" x="805.4" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
-<rect class="grow" style="animation-delay:0.72s" x="813.1" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
-<rect class="grow" style="animation-delay:0.74s" x="820.8" y="961.5" width="5.7" height="4.5" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.72s" x="813.1" y="961.5" width="5.7" height="4.5" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.74s" x="820.8" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
 <rect class="grow" style="animation-delay:0.76s" x="828.5" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
-<rect class="grow" style="animation-delay:0.78s" x="836.2" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
-<rect class="grow" style="animation-delay:0.80s" x="843.9" y="880.8" width="5.7" height="85.2" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.78s" x="836.2" y="880.8" width="5.7" height="85.2" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.80s" x="843.9" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
 <rect class="grow" style="animation-delay:0.82s" x="851.6" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
-<rect class="grow" style="animation-delay:0.84s" x="859.3" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
-<rect class="grow" style="animation-delay:0.86s" x="867.0" y="948.1" width="5.7" height="17.9" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.84s" x="859.3" y="948.1" width="5.7" height="17.9" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.86s" x="867.0" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
 <rect class="grow" style="animation-delay:0.88s" x="874.7" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
 <rect class="grow" style="animation-delay:0.90s" x="882.4" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
 <rect class="grow" style="animation-delay:0.92s" x="890.1" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
-<rect class="grow" style="animation-delay:0.94s" x="897.8" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
-<rect class="grow" style="animation-delay:0.96s" x="905.5" y="845.0" width="5.7" height="121.0" rx="1.5" fill="url(#bar)"/>
-<rect class="grow" style="animation-delay:0.98s" x="913.2" y="943.6" width="5.7" height="22.4" rx="1.5" fill="url(#bar)"/>
-<rect class="grow" style="animation-delay:1.00s" x="920.9" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
-<rect class="grow" style="animation-delay:1.02s" x="928.6" y="948.1" width="5.7" height="17.9" rx="1.5" fill="url(#bar)"/>
-<rect class="grow" style="animation-delay:1.04s" x="936.3" y="867.4" width="5.7" height="98.6" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.94s" x="897.8" y="845.0" width="5.7" height="121.0" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.96s" x="905.5" y="943.6" width="5.7" height="22.4" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:0.98s" x="913.2" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
+<rect class="grow" style="animation-delay:1.00s" x="920.9" y="948.1" width="5.7" height="17.9" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.02s" x="928.6" y="862.9" width="5.7" height="103.1" rx="1.5" fill="url(#bar)"/>
+<rect class="grow" style="animation-delay:1.04s" x="936.3" y="964.0" width="5.7" height="2.0" rx="1.5" fill="#21262d"/>
 <text class="mono" x="536" y="986" font-size="11" fill="#7d8590">contributions in the last year</text>
 <text class="mono" x="944" y="986" font-size="11" fill="#7d8590" text-anchor="end">peak 29</text>
-<text class="mono" x="952" y="1070" font-size="12" fill="#484f58" text-anchor="end">github.com/Hashir2022  |  updated 2026-12-12</text>
+<text class="mono" x="952" y="1070" font-size="12" fill="#484f58" text-anchor="end">github.com/Hashir2022  |  updated 2026-12-13</text>
 </svg>
